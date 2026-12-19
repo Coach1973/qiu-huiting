@@ -1,0 +1,178 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "開場主視覺",
+    "type": "實景照片",
+    "ratio": "3:4",
+    "ref": "公民新聞 PeoPo 報導照片",
+    "prompt": "",
+    "caption": "邱惠婷",
+    "alt": "邱惠婷在校友會活動上持麥克風致詞"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "生活事蹟",
+    "type": "實景照片",
+    "ratio": "4:3",
+    "ref": "公民新聞 PeoPo 報導照片",
+    "prompt": "",
+    "caption": "邱惠婷在校園",
+    "alt": "邱惠婷站在校園走廊，背景是綠地與椰子樹"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "學經歷",
+    "type": "實景照片",
+    "ratio": "16:9",
+    "ref": "校友會會員大會活動紀錄",
+    "prompt": "",
+    "caption": "校友會會員大會主席台",
+    "alt": "邱惠婷在校友會會員大會主席台發言"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "公益足跡",
+    "type": "實景照片",
+    "ratio": "16:9",
+    "ref": "公民新聞 PeoPo 報導照片",
+    "prompt": "",
+    "caption": "熱帶魚康輔社師生合影",
+    "alt": "邱惠婷與熱帶魚康輔社學生在教室合影"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/IMG-005.webp",
+    "section": "學經歷",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green and coral orange palette with delicate gold accents, bright cream background, soft morning light, refined editorial illustration style. A sunlit university art studio: wooden easel holding a colorful painting of tropical fish shapes, paint tubes and brushes in a jar, canvas rolls, green plants by a large window, gentle light rays. No people, no text, no numbers, no watermark, no readable words anywhere. Aspect ratio 4:3.",
+    "caption": "概念插畫",
+    "alt": "陽光灑進美術畫室，畫架上是熱帶魚水彩畫"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/IMG-006.webp",
+    "section": "生活事蹟",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green and coral orange palette with delicate gold accents, bright cream sky, soft morning light, refined editorial illustration style. A joyful outdoor summer camp in Taiwan: colorful tents, triangle bunting flags strung between tropical trees, a circle of students seen only from behind raising their hands around a campfire, green lawn, warm sunshine. No visible faces, no text, no numbers, no watermark, no readable words anywhere. Aspect ratio 16:9.",
+    "caption": "概念插畫",
+    "alt": "夏令營營火旁，學生們圍坐舉手歡呼"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/IMG-007.webp",
+    "section": "學經歷",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green and coral orange palette with delicate gold accents, bright warm interior, refined editorial illustration style. A warm alumni reunion banquet: round tables with coral tablecloths, guests seen only from behind raising glasses in a toast, string lights overhead, tropical flower centerpieces, joyful atmosphere. No visible faces, no text, no numbers, no watermark, no readable words anywhere. Aspect ratio 4:3.",
+    "caption": "概念插畫",
+    "alt": "校友餐會上大家舉杯同歡"
+  },
+  {
+    "id": "IMG-008",
+    "file": "images/IMG-008.webp",
+    "section": "專長",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green and coral orange palette with delicate gold circuit-line accents, bright cream background, soft workshop light, refined editorial illustration style. An electronics repair workbench: an opened laptop showing its circuit board, soldering iron with a thin wisp of smoke, multimeter, magnifying desk lamp, neatly arranged screwdrivers, a smartphone and a tablet waiting for repair, a pair of hands working carefully. No faces, no text, no numbers, no watermark, no readable words anywhere. Aspect ratio 16:9.",
+    "caption": "概念插畫",
+    "alt": "維修工作台上拆開的筆電與焊接工具"
+  },
+  {
+    "id": "IMG-009",
+    "file": "images/IMG-009.webp",
+    "section": "專長",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green and coral orange palette with delicate gold circuit-line accents, bright cream background, soft light, refined editorial illustration style. Hard drive data rescue concept: an opened hard disk drive with shining silver platters, streams of golden light particles flowing from the platters into an open laptop, small coral orange folder shapes floating along the light stream, hopeful mood. No people, no text, no numbers, no watermark, no readable words anywhere. Aspect ratio 4:3.",
+    "caption": "概念插畫",
+    "alt": "硬碟資料化作金色光流回到筆電"
+  },
+  {
+    "id": "IMG-010",
+    "file": "images/IMG-010.webp",
+    "section": "公益足跡",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green and coral orange palette with delicate gold accents, bright cream background, soft window light, refined editorial illustration style. A cozy sewing table remaking second-hand clothes: a vintage sewing machine, colorful folded shirts and denim jeans, patchwork fabric pieces, spools of thread, scissors and measuring tape, a finished tote bag made from old jeans. No people, no text, no numbers, no watermark, no readable words anywhere. Aspect ratio 4:3.",
+    "caption": "概念插畫",
+    "alt": "縫紉桌上的二手衣與牛仔布改造提袋"
+  },
+  {
+    "id": "IMG-011",
+    "file": "images/IMG-011.webp",
+    "section": "聯絡與連結",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green and coral orange palette with delicate gold accents, bright blue sky, soft morning light, refined editorial illustration style. A sunny street corner in Yongkang District, Tainan, Taiwan: a small friendly electronics repair shop with a coral orange awning and large glass windows showing laptops inside, scooters parked outside, a big banyan tree, a small park across the street, warm neighborhood feeling. No people faces, no readable sign text, no numbers, no watermark, no words anywhere. Aspect ratio 4:3.",
+    "caption": "概念插畫",
+    "alt": "永康街角的維修中心，珊瑚橘遮陽棚與機車"
+  },
+  {
+    "id": "IMG-012",
+    "file": "images/IMG-012.webp",
+    "section": "專長",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "無",
+    "prompt": "Warm watercolor and ink line illustration, teal green circuit board with flowing gold traces like rivers, coral orange electronic components, soft glow, bright cream edges, refined editorial illustration style. Macro view of a beautiful printed circuit board: golden pathways branching and reconnecting, round capacitor towers, a central chip, tiny points of light traveling along the traces like a city map at dawn. No people, no text, no numbers, no watermark, no readable words anywhere. Aspect ratio 16:9.",
+    "caption": "概念插畫",
+    "alt": "電路板上金色線路像河流一樣連通"
+  },
+  {
+    "id": "IMG-013",
+    "file": "images/IMG-013.webp",
+    "section": "媒體報導",
+    "type": "媒體縮圖",
+    "ratio": "16:9",
+    "ref": "公民新聞 PeoPo 報導原文縮圖",
+    "prompt": "",
+    "caption": "公民新聞 PeoPo 報導縮圖",
+    "alt": "邱惠婷在校友會活動上致詞"
+  },
+  {
+    "id": "IMG-014",
+    "file": "images/IMG-014.webp",
+    "section": "媒體報導",
+    "type": "媒體縮圖",
+    "ratio": "16:9",
+    "ref": "公民新聞 PeoPo 報導內照片",
+    "prompt": "",
+    "caption": "公民新聞 PeoPo 報導縮圖",
+    "alt": "熱帶魚康輔社學生在校園走廊受訪"
+  },
+  {
+    "id": "IMG-015",
+    "file": "images/IMG-015.webp",
+    "section": "媒體報導",
+    "type": "媒體縮圖",
+    "ratio": "16:9",
+    "ref": "公民新聞 PeoPo 報導原文縮圖",
+    "prompt": "",
+    "caption": "公民新聞 PeoPo 報導縮圖",
+    "alt": "邱惠婷在 TUT 夏一跳夏令營海報旁手持發票袋"
+  },
+  {
+    "id": "IMG-016",
+    "file": "images/IMG-016.webp",
+    "section": "媒體報導",
+    "type": "媒體縮圖",
+    "ratio": "4:3",
+    "ref": "台南應用科技大學秘書室公告原文縮圖",
+    "prompt": "",
+    "caption": "台南應用科技大學秘書室公告縮圖",
+    "alt": "縫繡新生活活動合影"
+  }
+]
